@@ -49,7 +49,7 @@ Plans are afoot to host a **Go programming conference in India**.
 
 * [Adnaan Badr](https://twitter.com/adnaanx) Bangalore
 * [Ajey Gore](https://twitter.com/AjeyGore)  Noida
-* [Dheerak Kumar](https://twitter.com/codepodu) Bangalore
+* [Dheeraj Kumar](https://twitter.com/codepodu) Bangalore
 * [Gautam Rege](https://twitter.com/gautamrege) Pune
 * [Girish Sonawane](https://twitter.com/girishso) Pune
 * [Javed Khan](https://twitter.com/tuxcanfly) Hyderabad
