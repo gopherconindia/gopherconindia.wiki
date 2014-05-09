@@ -1,0 +1,63 @@
+Plans are afoot to host a **Go programming conference in India**.
+
+**When**: To be decided.
+
+**Location**:
+
+* Bangalore or
+* Pune
+
+**Sponsors (committed)**: 
+
+* [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
+* [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
+
+**Companies in India** either working on or planning to work with Golang: (I will update this list as I get more information...)
+
+* [Aruba Networks](http://www.arubanetworks.com/) Bangalore. Go is used in their [ClearPass Access Management System](http://www.arubanetworks.com/products/clearpass/). 
+* [Axelerant](https://twitter.com/axelerant) Srinagar(?)
+* [Blackbuck Computing Inc.](http://blackbuck.mobi/) Bangalore
+* [Cloud Vision Systems and Solutions Pvt. Ltd.](http://cloudvisionsys.com/index.php) Pune
+* [Couchbase](http://www.couchbase.com/) Bangalore (Refer: [Manik Taneja](https://www.facebook.com/manik.taneja))
+* [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
+* [QBurst](http://www.qburst.com/) Trivandrum
+* [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
+* [RedHat](http://www.redhat.com/) Pune
+* [Sedin Technologies Pvt. Ltd.](http://www.railsfactory.com/) Chennai and Bangalore
+* [ThinkLABS](http://www.thinklabs.in/) Mumbai
+* [Thoughtworks](http://www.thoughtworks.com/) Bangalore
+* [Zynga](http://company.zynga.com/careers/positions/locations/bangalore-india) Bangalore
+
+**Note**: We will need links to their GitHub repos of Go projects, if any.
+
+**Go Meetups in India**:
+
+* [Delhi NCR Go Meetup Group](http://www.meetup.com/meetup-group-VaRDXGTH/) New Delhi
+* [Golang India](http://www.meetup.com/Golang-India/) Bangalore
+* [Golang Pune](http://www.meetup.com/Golang-Pune/) Pune
+
+**Twitter account for the conference**: [https://twitter.com/GopherConIndia](https://twitter.com/GopherConIndia)
+
+**Hashtag for the conference**: #gopherconindia
+
+**GoIndia List on Twitter**: (I will update this list as I get more information...)
+
+* [GoIndia List](https://twitter.com/IndianGuru/goindia/members)
+
+**Conference Volunteers**:
+
+* [Ajey Gore](https://twitter.com/AjeyGore)  Noida
+* [Gautam Rege](https://twitter.com/gautamrege) Pune
+* [Karan Misra](https://twitter.com/kid0m4n) Bangalore
+* Sameer Oak Pune
+* [Satish Talim](https://twitter.com/IndianGuru) Pune
+
+**Assistance is being offered by**:
+
+* [Gopher Academy](http://www.gopheracademy.com/) - I have met and in touch with [Brian Ketelsen](https://twitter.com/bketelsen), [Erik St. Martin](https://twitter.com/erikstmartin) and [William Kennedy](https://twitter.com/goinggodotnet).
+* [Andrew Gerrand](https://twitter.com/enneff) Google Sydney, Australia.
+* [Marsee Henon](https://twitter.com/marsee) Sr. Community Manager, O'Reilly User Group Program at O'Reilly Media Inc.
+
+**Our open public planning board**: [Planning](https://trello.com/b/1nKrqads/planning)
+
+**Contact**: satish@joshsoftware.com
