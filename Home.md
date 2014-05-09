@@ -46,6 +46,7 @@ Plans are afoot to host a **Go programming conference in India**.
 
 **Conference Volunteers**:
 
+* [Adnaan Badr](https://twitter.com/adnaanx) Bangalore
 * [Ajey Gore](https://twitter.com/AjeyGore)  Noida
 * [Gautam Rege](https://twitter.com/gautamrege) Pune
 * [Karan Misra](https://twitter.com/kid0m4n) Bangalore
