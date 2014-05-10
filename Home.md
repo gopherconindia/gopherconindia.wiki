@@ -57,6 +57,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Navid Shaikh](https://twitter.com/swordphilic) Pune
 * Sameer Oak Pune
 * [Satish Talim](https://twitter.com/IndianGuru) Pune
+* [Shrayas Rajagopal](https://twitter.com/shrayasr) Bangalore
 
 **Assistance is being offered by**:
 
