@@ -55,6 +55,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Javed Khan](https://twitter.com/tuxcanfly) Hyderabad
 * [Karan Misra](https://twitter.com/kid0m4n) Bangalore
 * [Navid Shaikh](https://twitter.com/swordphilic) Pune
+* [Nishant Modak](https://twitter.com/nishantmodak) Pune
 * [Pravin Kumar(Mishra)](https://twitter.com/pravinmishra88) New Delhi
 * Sameer Oak Pune
 * [Satish Talim](https://twitter.com/IndianGuru) Pune
