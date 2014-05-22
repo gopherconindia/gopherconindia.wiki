@@ -29,6 +29,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [RedHat](http://www.redhat.com/) Pune
 * [Sedin Technologies Pvt. Ltd.](http://www.railsfactory.com/) Chennai and Bangalore
 * [ShepHertz](http://www.shephertz.com/) Gurgaon
+* [Spritle Software](http://www.spritle.com/) Chennai
 * [ThinkLABS](http://www.thinklabs.in/) Mumbai
 * [Thoughtworks](http://www.thoughtworks.com/) Bangalore
 * [Zynga](http://company.zynga.com/careers/positions/locations/bangalore-india) Bangalore
