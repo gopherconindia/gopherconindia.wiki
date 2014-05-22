@@ -27,6 +27,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Couchbase](http://www.couchbase.com/) Bangalore (Refer: [Manik Taneja](https://www.facebook.com/manik.taneja))
 * [Exponential Inc.](https://twitter.com/exponentialinc) Noida
 * [iam+](http://i.am/default.html) Bangalore
+* [ishi systems](http://www.ishisystems.com/) Ahmedabad
 * [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
 * [QBurst](http://www.qburst.com/) Trivandrum
 * [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
