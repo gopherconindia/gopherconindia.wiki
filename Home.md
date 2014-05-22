@@ -9,6 +9,10 @@ Plans are afoot to host a **Go programming conference in India**.
 * Bangalore or
 * Pune
 
+**Trust for the conference**
+
+* Innovation Technology Trust (ITT)
+
 **Website**
 
 * [http://gophercon.in/](http://gophercon.in/)
