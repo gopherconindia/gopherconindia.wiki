@@ -19,6 +19,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Blackbuck Computing Inc.](http://blackbuck.mobi/) Bangalore
 * [Cloud Vision Systems and Solutions Pvt. Ltd.](http://cloudvisionsys.com/index.php) Pune
 * [Couchbase](http://www.couchbase.com/) Bangalore (Refer: [Manik Taneja](https://www.facebook.com/manik.taneja))
+* [Exponential Inc.](https://twitter.com/exponentialinc) Noida
 * [iam+](http://i.am/default.html) Bangalore
 * [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
 * [QBurst](http://www.qburst.com/) Trivandrum
