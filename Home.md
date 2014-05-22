@@ -60,6 +60,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Nishant Modak](https://twitter.com/nishantmodak) Pune
 * [Pravin Kumar(Mishra)](https://twitter.com/pravinmishra88) New Delhi
 * Sameer Oak Pune
+* Santosh B Malleshappa Mysore
 * [Satish Talim](https://twitter.com/IndianGuru) Pune
 * [Shrayas Rajagopal](https://twitter.com/shrayasr) Bangalore
 
