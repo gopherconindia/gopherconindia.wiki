@@ -9,6 +9,14 @@ Plans are afoot to host a **Go programming conference in India**.
 * Bangalore or
 * Pune
 
+**Website**
+
+* [http://gophercon.in/](http://gophercon.in/)
+
+**Twitter Handle**
+
+* [https://twitter.com/GopherConIndia](https://twitter.com/GopherConIndia)
+
 **Sponsors (committed)**: 
 
 * [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
