@@ -1,6 +1,8 @@
 Plans are afoot to host a **Go programming conference in India**.
 
-**When**: To be decided.
+**When**: 
+
+* Possibly in Feb/Mar 2015.
 
 **Location**:
 
