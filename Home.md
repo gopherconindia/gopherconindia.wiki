@@ -2,7 +2,7 @@ Plans are afoot to host a **Go programming conference in India**.
 
 **When**: 
 
-* Possibly in Jan - Mar 2015.
+* Feb. 20-21, 2015.
 
 **Location**:
 
