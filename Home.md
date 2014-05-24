@@ -17,6 +17,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [http://gophercon.in/](http://gophercon.in/)
 * [http://lanyrd.com/2015/gopherconindia/](http://lanyrd.com/2015/gopherconindia/)
 * [Facebook page](https://www.facebook.com/pages/Gopherconindia/732057883513320)
+* [G+ page](https://plus.google.com/b/110396546927072297938/110396546927072297938/about/p/pub)
 
 **Sponsors (committed)**: 
 
