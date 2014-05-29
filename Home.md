@@ -38,6 +38,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [QBurst](http://www.qburst.com/) Trivandrum
 * [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
 * [RedHat](http://www.redhat.com/) Pune
+* [Revealing Hour Creations](http://revealinghour.in/) Pune
 * [Sedin Technologies Pvt. Ltd.](http://www.railsfactory.com/) Chennai and Bangalore
 * [ShepHertz](http://www.shephertz.com/) Gurgaon
 * [Spritle Software](http://www.spritle.com/) Chennai
