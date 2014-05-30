@@ -19,7 +19,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Facebook page](https://www.facebook.com/pages/Gopherconindia/732057883513320)
 * [G+ page](https://plus.google.com/110396546927072297938/posts)
 
-**Sponsors (committed)**: 
+**Sponsors (Gold - committed)**: 
 
 * [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
 * [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
