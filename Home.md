@@ -32,6 +32,7 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Cloud Vision Systems and Solutions Pvt. Ltd.](http://cloudvisionsys.com/index.php) Pune
 * [Couchbase](http://www.couchbase.com/) Bangalore (Refer: [Manik Taneja](https://www.facebook.com/manik.taneja))
 * [Exponential Inc.](https://twitter.com/exponentialinc) Noida
+* Helpshift Mumbai
 * [HIFX IT & Media Services Private Limited](http://hifx.co.in/) Kochi
 * [iam+](http://i.am/default.html) Bangalore
 * Icicle Technologies Private Ltd Mumbai
