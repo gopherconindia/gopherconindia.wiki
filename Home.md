@@ -27,6 +27,7 @@ Plans are afoot to host a **Go programming conference in India**.
 **Companies in India** either working on or planning to work with Golang: (I will update this list as I get more information...)
 
 * [Aruba Networks](http://www.arubanetworks.com/) Bangalore. Go is used in their [ClearPass Access Management System](http://www.arubanetworks.com/products/clearpass/). 
+* Bigtree Entertainment Pvt.Ltd. (BookMyShow) Mumbai
 * [Blackbuck Computing Inc.](http://blackbuck.mobi/) Bangalore
 * [Cloud Vision Systems and Solutions Pvt. Ltd.](http://cloudvisionsys.com/index.php) Pune
 * [Couchbase](http://www.couchbase.com/) Bangalore (Refer: [Manik Taneja](https://www.facebook.com/manik.taneja))
