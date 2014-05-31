@@ -19,11 +19,6 @@ Plans are afoot to host a **Go programming conference in India**.
 * [Facebook page](https://www.facebook.com/pages/Gopherconindia/732057883513320)
 * [G+ page](https://plus.google.com/110396546927072297938/posts)
 
-**Sponsors (Gold - committed)**: 
-
-* [Josh Software Pvt. Ltd.](http://www.joshsoftware.com/) Pune
-* [Qwinix Technologies Pvt. Ltd.](http://www.qwinixtech.com/) Mysore
-
 **Companies in India** either working on or planning to work with Golang: (I will update this list as I get more information...)
 
 * [Aruba Networks](http://www.arubanetworks.com/) Bangalore. Go is used in their [ClearPass Access Management System](http://www.arubanetworks.com/products/clearpass/). 
